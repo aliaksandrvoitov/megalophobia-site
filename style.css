@@ -1,0 +1,4 @@
+:root{color-scheme:dark}body{margin:0;background:#140f22;color:#e9e4f5;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 20px 80px}h1{font-weight:300;letter-spacing:.4em;font-size:20px;margin:0 0 6px}
+.sub{opacity:.6;letter-spacing:.15em;font-size:12px;text-transform:uppercase;margin-bottom:40px}h2{font-weight:400;font-size:15px;letter-spacing:.2em;text-transform:uppercase;margin-top:36px;opacity:.85}
+a{color:#e8d9a0}nav{margin-top:48px;font-size:13px;opacity:.7}nav a{margin-right:18px}
